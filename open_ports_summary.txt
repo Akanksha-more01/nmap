@@ -1,0 +1,2 @@
+# Nmap 7.80 scan initiated Mon Oct 20 21:15:58 2025 as: nmap -sT -sV --open -T4 -oA C:\\temp\\scan_results 192.168.95.0/24
+Host: 192.168.95.1 ()	Ports: 135/open/tcp//msrpc//Microsoft Windows RPC/, 139/open/tcp//netbios-ssn//Microsoft Windows netbios-ssn/, 445/open/tcp//microsoft-ds?///, 902/open/tcp//ssl|vmware-auth//VMware Authentication Daemon 1.10 (Uses VNC, SOAP)/, 912/open/tcp//vmware-auth//VMware Authentication Daemon 1.0 (Uses VNC, SOAP)/, 2869/open/tcp//http//Microsoft HTTPAPI httpd 2.0 (SSDP|UPnP)/, 7070/open/tcp//ssl|realserver?///	Ignored State: filtered (993)
